@@ -5,12 +5,24 @@
     - ai-roleplay-chapters
     - play-your-own-character
     - ai-plays-everyone-else
-- name: Japanese and anime
+    - ai-roleplay-app-comparison
+- name: Anime and Asian fiction
   guides:
     - japanese-dialogue-ai-roleplay
     - romaji-and-translation
     - ai-anime-fanfiction-apps
+    - isekai-regression-transmigration
+    - wuxia-xianxia-terms
 - name: Long stories
   guides:
     - ai-roleplay-consistency
     - ai-roleplay-world-wiki
+    - interactive-story-endings
+- name: Story craft
+  guides:
+    - ai-roleplay-character-stats
+    - ai-roleplay-character-sheet
+    - slow-burn-romance-roleplay
+- name: Moving apps
+  guides:
+    - export-import-roleplay-chats
