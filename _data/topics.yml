@@ -6,6 +6,9 @@
     - play-your-own-character
     - ai-plays-everyone-else
     - ai-roleplay-app-comparison
+    - roleplay-terms-glossary
+    - ai-roleplay-free-plans
+    - ai-models-roleplay-table
 - name: Anime and Asian fiction
   guides:
     - japanese-dialogue-ai-roleplay
@@ -13,6 +16,7 @@
     - ai-anime-fanfiction-apps
     - isekai-regression-transmigration
     - wuxia-xianxia-terms
+    - otome-game-terms
 - name: Long stories
   guides:
     - ai-roleplay-consistency
@@ -23,6 +27,10 @@
     - ai-roleplay-character-stats
     - ai-roleplay-character-sheet
     - slow-burn-romance-roleplay
+    - mystery-roleplay-clues
+    - roleplay-dice-probability
+    - character-motivation-template
+    - romance-tropes-roleplay
 - name: Moving apps
   guides:
     - export-import-roleplay-chats
