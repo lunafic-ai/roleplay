@@ -2,12 +2,12 @@
 title: "Slow Burn Romance in AI Roleplay: A Pacing Guide"
 description: "How to pace a slow burn romance in AI roleplay: six stages, the signals that a stage is done, what goes in the wiki and notes, and how to stop the AI rushing."
 date: 2026-12-02
-last_checked: 2026-11-07
+last_checked: 2026-12-06
 ---
 
 > **Summary.** A slow burn romance in AI roleplay works when the story has a clear reason the two characters cannot simply get together, and each stage of the romance ends only when the story shows a visible sign that it has. Put that reason and each character's limits in the world's wiki, keep promises and turning points as story notes, and correct the pace with an out-of-character note instead of rewriting the character.
 
-> Written by the Lunafic team. [Lunafic](https://lunafic.ai) is our AI roleplay app, and this guide describes it alongside the general method. Facts last checked November 7, 2026.
+> Written by the Lunafic team. [Lunafic](https://lunafic.ai) is our AI roleplay app, and this guide describes it alongside the general method. Facts last checked December 6, 2026.
 
 ## Overview
 
@@ -49,8 +49,8 @@ A big signal too early, such as a confession in the first chapter, is the moment
 On Lunafic, the [Wiki](https://lunafic.ai/docs/the-wiki) holds what is true when every story starts. For a slow burn, a few panels do most of the work:
 
 - **The obstacle, as Lore.** One short Lore entry that says what stops the two from being together and what it would cost. If the story breaks without it, set it to Always or star the entry.
-- **Personality in three moods.** In public, in private, and under pressure, as the [character docs](https://lunafic.ai/docs/building-characters) suggest. A slow burn lives in the gap between the public mood and the private one.
-- **Wants and Pushback.** What the love interest wants right now, and what they refuse or doubt, even from someone they like. Build with AI adds both lines to every character it writes.
+- **Personality in three moods.** In public, in private, and under pressure. A slow burn lives in the gap between the public mood and the private one.
+- **Wants and Will not.** What the love interest wants right now, and the line they will not cross to get it. [Wants and Will not](https://lunafic.ai/docs/wants) explains both lines, and Build with AI adds them to every character it writes.
 - **Knowledge.** What each character does not know about the other. A character cannot react to a feeling they have not noticed yet.
 - **Secrets.** Each secret in its own row, with Who knows. Characters in the scene who do not know a secret are written unaware of it, which keeps a hidden feeling hidden.
 - **Relationships.** How each one sees the other at the start, and what they call each other.
@@ -101,7 +101,7 @@ This guide does not describe the world's endings or guarded panels. The story is
 
 ### How do I stop the AI from rushing a romance?
 
-Give the love interest a Pushback line and a clear obstacle in the Wiki, then use an out-of-character note such as /ooc "slow down" when a reply moves too fast. Fix the character's Personality panel if it keeps happening.
+Give the love interest a Will not line and a clear obstacle in the Wiki, then use an out-of-character note such as /ooc "slow down" when a reply moves too fast. Fix the character's Personality panel if it keeps happening.
 
 ### How long should a slow burn take?
 

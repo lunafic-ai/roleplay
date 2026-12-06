@@ -2,12 +2,12 @@
 title: "AI Roleplay Character Sheet Template"
 description: "A copyable AI roleplay character sheet template: each field, what it teaches the AI, what to leave out, and a filled example from a real Lunafic world."
 date: 2026-11-28
-last_checked: 2026-11-07
+last_checked: 2026-12-06
 ---
 
-> **Summary.** An AI roleplay character sheet works when every field changes how the character talks or acts in the next scene: speech style, personality in three moods, at least five speech examples, what they know, their secrets, what they want and what they push back on. The template below follows the panels of a character in the Lunafic Wiki, and it also works pasted into the character description of any other app.
+> **Summary.** An AI roleplay character sheet works when every field changes how the character talks or acts in the next scene: speech style, personality in three moods, at least five speech examples, what they know, their secrets, what they want and what they will not do to get it. The template below follows the panels of a character in the Lunafic Wiki, and it also works pasted into the character description of any other app.
 
-> Written by the Lunafic team. [Lunafic](https://lunafic.ai) is our AI roleplay app, and this guide describes it alongside the general method. Facts last checked November 7, 2026.
+> Written by the Lunafic team. [Lunafic](https://lunafic.ai) is our AI roleplay app, and this guide describes it alongside the general method. Facts last checked December 6, 2026.
 
 ## Overview
 
@@ -34,7 +34,7 @@ In public:
 In private:
 Under pressure:
 Wants right now:
-Pushback (what they refuse or doubt, even from someone they like):
+Will not (the line they do not cross to get what they want):
 
 SPEECH STYLE
 Sentence length and rhythm:
@@ -75,7 +75,7 @@ PRIVATE NOTES (ideas and reminders, never sent to the AI)
 | Series | The source, for fanfiction | Filling it for an original character |
 | Personality, three moods | How the character acts in each kind of scene. The third mood is where scenes live | One line like "kind but shy," which is a mood, not a personality |
 | Wants | What the character is after right now, so they act instead of waiting | A life goal with no link to the current scene |
-| Pushback | What they refuse, so they do not agree with everything | Leaving it out, which makes every character agreeable |
+| Will not | The line they do not cross, so they do not agree with everything | Leaving it out, which makes every character agreeable |
 | Speech style | Rhythm, sentence endings, tics, banned words | Describing the voice with adjectives only, like "cold" |
 | Speech examples | The strongest teaching field. Real lines in the character's voice | Five lines in the same mood |
 | Knowledge | What the character can and cannot mention | Leaving it empty, so the character knows everything the author knows |
@@ -95,7 +95,7 @@ Its open panels show the template at work:
 - **Personality with a behavior rule.** Euler's Personality panel says she reacts to kindness with suspicion and hides her gratitude behind threats of "vengeance," which usually means doing something helpful in return to settle the score. That one rule tells the AI what to do in hundreds of scenes.
 - **Three moods in one panel.** The same panel covers her public self (disciplined, quick to point out bad manners), her private self (lonely, craving real connection) and her pressure mood (flustered, covering it with even sharper words).
 - **A relationship as a feeling.** Her Relationships row for Haru says he returned her family crest ring without knowing what it meant, and that she has been trying to repay that debt ever since. It gives the AI a reason for every threat she makes at him.
-- **Pushback for the player's character.** Haru's Personality panel ends with "Teasing comes easily to him, cruelty never does." It sets a limit the AI keeps when it describes him.
+- **A limit for the player's character.** Haru's Personality panel ends with "Teasing comes easily to him, cruelty never does." It sets a limit the AI keeps when it describes him.
 - **An honest weakness.** Haru's Abilities panel ends with "A complete beginner at fencing and etiquette," which gives scenes a reason for Euler to correct him.
 
 The Speech Style and Speech Examples panels in this world are guarded, so players cannot read them. Two of Euler's example lines show the range the template asks for:
@@ -110,12 +110,12 @@ The first is the haughty default. The second is the same threat, softened, which
 In Lunafic, each section of the template becomes a panel of a Character entry in the [Wiki](https://lunafic.ai/docs/the-wiki). A few things change how it behaves:
 
 - **Visibility per panel.** Always panels go to the AI with every reply, On stage panels only while that character is present, and Private panels not at all. Voice and personality fit On stage. Private notes fit Private.
-- **Build with AI.** It drafts the panels from a short description, gives every character a Pushback line and a Wants line, and does not invent family members, partners or a tragic past the description did not mention. The author reads and fixes it before playing.
+- **Build with AI.** It drafts the panels from a short description, gives every character a Wants line and a Will not line ([Wants and Will not](https://lunafic.ai/docs/wants)), and does not invent family members, partners or a tragic past the description did not mention. The author reads and fixes it before playing.
 - **Secrets table.** New characters get a Secrets table, one secret per row, with a Who knows column. Characters in the scene who do not know a secret are written unaware of it.
 - **Knowledge grows in play.** When a character learns something during the story, they keep knowing it.
 - **Guarded panels.** In a released Playable World, a guarded panel still shapes the AI's writing, but players cannot read it.
 
-The docs suggest a ten minute test: write one scene, read the reply, find where the voice went flat, and fix that panel. A fixed panel improves every later scene. Details are in [Build a character the AI can play](https://lunafic.ai/docs/building-characters) and [Keep your Wiki lean](https://lunafic.ai/docs/world-bible-best-practices).
+A ten minute test helps: write one scene, read the reply, find where the voice went flat, and fix that panel. A fixed panel improves every later scene. Details are in [The Wiki](https://lunafic.ai/docs/the-wiki) and [Wants and Will not](https://lunafic.ai/docs/wants).
 
 ## Constraints and trade-offs
 
@@ -128,7 +128,7 @@ The docs suggest a ten minute test: write one scene, read the reply, find where 
 
 ### What should an AI roleplay character sheet include?
 
-Personality in three moods, speech style, at least five varied speech examples, knowledge, secrets, wants and pushback. Appearance and background can stay short.
+Personality in three moods, speech style, at least five varied speech examples, knowledge, secrets, and the Wants and Will not lines. Appearance and background can stay short.
 
 ### How long should a character sheet be?
 
@@ -136,7 +136,7 @@ As short as possible while the voice still sounds right. Fill the personality an
 
 ### Why does the AI make every character agree with me?
 
-The sheet usually has no pushback. Write what the character refuses or doubts, even from someone they like, and what they want right now.
+The sheet usually has no Will not line. Write what the character wants right now and the line they will not cross to get it, as [Wants and Will not](https://lunafic.ai/docs/wants) describes.
 
 ### Can I use this template outside Lunafic?
 

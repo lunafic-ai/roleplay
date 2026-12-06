@@ -2,12 +2,12 @@
 title: "How to Write Endings for an Interactive Story"
 description: "How to write endings for an interactive story or AI roleplay: kinds of endings, conditions, hints and epilogues, plus how Lunafic endings work, with an example."
 date: 2026-11-25
-last_checked: 2026-11-07
+last_checked: 2026-12-06
 ---
 
 > **Summary.** To write endings for an interactive story, name the question the story asks, then write each ending as a set of facts that must be true when the story stops, plus a short closing scene. On Lunafic, an author adds up to seven endings to a Playable World, and after a minimum number of turns the AI reads each ending's conditions and delivers the one the story earned.
 
-> Written by the Lunafic team. [Lunafic](https://lunafic.ai) is our AI roleplay app, and this guide describes it alongside the general method. Facts last checked November 7, 2026.
+> Written by the Lunafic team. [Lunafic](https://lunafic.ai) is our AI roleplay app, and this guide describes it alongside the general method. Facts last checked December 6, 2026.
 
 ## Overview
 
@@ -50,7 +50,7 @@ On Lunafic, endings belong to Playable Worlds. An author adds them in the world'
 | :--- | :--- | :--- |
 | Ending name | Yes | Named by feeling, like The sad ending or The true ending |
 | For role | No | Any role, or one role. A role ending only reaches players of that role |
-| Ending rarity | No | Common, Rare or Legendary. Players see the rarity when they reach it |
+| Ending rarity | No | Common, Rare or Legendary. Players see the rarity on found and locked endings |
 | Ending available at | Yes, at least 10 | The earliest turn the ending can happen |
 | Detailed conditions | Yes | A prompt for the AI: what must have happened, who must be present, what the player did or refused. Up to 2,000 characters |
 | Epilogue | No | A short example of the closing scene, so the AI can tailor it. Up to 2,000 characters |
@@ -63,8 +63,8 @@ During play, as [Endings, and how a story finishes](https://lunafic.ai/docs/endi
 
 - Once the minimum turn count has passed, the AI checks the conditions against the story so far and judges whether the ending is earned. A single reply can deliver at most one ending.
 - The player can reach endings written for their role, plus endings open to any role.
-- In the right panel, This world, then Endings shows how many endings the player reached out of how many exist. Reached endings show their name and rarity. Endings not yet found appear as sealed silhouettes labeled Undiscovered, and their conditions and hints stay hidden.
-- When an ending arrives, a card shows its name, rarity and artwork. The epilogue written above the card is the real finish. The card asks how the world felt, and Keep this story closes it, so the player can keep playing.
+- In the right panel, This world, then Endings shows how many endings the player reached out of how many exist. Reached endings show their name and rarity. An ending not yet found shows as a locked card with its name blurred. The player still sees its rarity and the author's hint, while the conditions and the epilogue stay hidden.
+- When an ending arrives, a card shows its name, rarity and artwork. The epilogue written above the card is the real finish. The card asks how the world felt, and Keep this story closes it, so the player can keep playing. Finish this story on the same card ends the story with that epilogue as its last scene, as [Finish a story](https://lunafic.ai/docs/finish-a-story) describes.
 - A player who plays as themselves or writes their own hero has no ending to reach. Endings are written for roles.
 
 ## Writing conditions the AI can judge
@@ -96,9 +96,9 @@ This guide does not list the ending names, hints or conditions. Players find tho
 ## Constraints and trade-offs
 
 - **The AI judges, not a script.** Conditions are a prompt. A clear condition is judged well most of the time, and a vague one can fire early, late, or not at all.
-- **Hints may change.** According to the docs, how strongly hints reach players is still being adjusted.
+- **Hints are public.** A locked ending shows its rarity and the author's hint, so every player reads the hint before reaching the ending. Write it to point at the path, not to give the answer.
 - **Endings need a role.** Players who play as themselves or as their own hero cannot reach endings.
-- **Reaching an ending does not lock the story.** The player can keep playing after the card.
+- **Reaching an ending does not lock the story.** The player can keep playing after the card, or press Finish this story to end it there.
 
 ## FAQ
 
@@ -112,7 +112,7 @@ Usually yes. A failure ending makes success feel earned, and it gives players wh
 
 ### Do players see the conditions of an ending?
 
-No. Unfound endings show as sealed silhouettes marked Undiscovered. The conditions and the author's hints do not show in the endings list.
+No. An unfound ending shows as a locked card with its name blurred. The player sees its rarity and the author's hint, but the conditions and the epilogue stay hidden.
 
 ### Does an ending mean the story branches?
 
